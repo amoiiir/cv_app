@@ -1,0 +1,13 @@
+{
+  "name": "mydigital-id",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "corepack pnpm --dir apps/backend build && corepack pnpm --dir apps/frontend build",
+    "lint": "corepack pnpm --dir apps/backend lint && corepack pnpm --dir apps/frontend lint"
+  }
+}
